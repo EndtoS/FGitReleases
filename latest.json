@@ -1,29 +1,29 @@
 {
-  "version": "0.9.17",
-  "notes": "FGit 0.9.17",
-  "publishedAt": "2026-12-04T09:41:25.094Z",
-  "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.17/FGit-Setup-0.9.17.exe",
+  "version": "0.9.18",
+  "notes": "FGit 0.9.18",
+  "publishedAt": "2026-12-04T10:24:19.144Z",
+  "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.18/FGit-Setup-0.9.18.exe",
   "assets": [
     {
-      "name": "FGit-Setup-0.9.17.exe",
+      "name": "FGit-Setup-0.9.18.exe",
       "label": "Windows 安装版 exe(推荐/自动更新默认)",
-      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.17/FGit-Setup-0.9.17.exe",
-      "sha256": "aa6fd5cf7346de7b9b1b18caa1bb39ca1c8d3495d2f6d7b7ad2d2fcbdd887a6d",
-      "size": 89523496
+      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.18/FGit-Setup-0.9.18.exe",
+      "sha256": "c9640a13d775dee1c04bdeeb1e94bb215695d400cf70699d8bc946a81ea8a29d",
+      "size": 89508519
     },
     {
-      "name": "FGit-Portable-0.9.17.exe",
+      "name": "FGit-Portable-0.9.18.exe",
       "label": "Windows 便携版",
-      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.17/FGit-Portable-0.9.17.exe",
-      "sha256": "9991b79e07673ca289b73f753702aec5adcd3a1e94d77825f436e9fd6d46cf17",
-      "size": 89296484
+      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.18/FGit-Portable-0.9.18.exe",
+      "sha256": "0b6f31e46e30b399592a31da91880f99485e443f7d135e483bbd38e9e423cd71",
+      "size": 89281499
     },
     {
-      "name": "FGit-Setup-0.9.17.msi",
+      "name": "FGit-Setup-0.9.18.msi",
       "label": "Windows MSI 安装包(手动下载)",
-      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.17/FGit-Setup-0.9.17.msi",
-      "sha256": "736813d4117cffca7ba502d143cfb37e6f599e3fb241c4185ed64f02fbff790f",
-      "size": 102567936
+      "url": "https://github.com/EndtoS/FGitReleases/releases/download/v0.9.18/FGit-Setup-0.9.18.msi",
+      "sha256": "cfe864ff4eb28a05e316dd736f31c12422a287feb97093b0d3945734d1ec9fcb",
+      "size": 102551552
     }
   ]
 }
